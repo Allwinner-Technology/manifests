@@ -17,6 +17,6 @@ Additional chips add their own `<chip>/default.xml` on `main`.
 ## Usage
 
 ```bash
-repo init -u http://172.16.7.200:10082/Allwinner-Technology/manifests.git -b main -m v821/default.xml
+repo init -u https://github.com/Allwinner-Technology/manifests.git -b main -m v821/default.xml
 repo sync
 ```
