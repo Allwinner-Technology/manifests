@@ -1,20 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="gitea" fetch="http://172.16.7.200:10082/Allwinner-Technology" />
-  <default revision="sun300iw1-v821" remote="gitea" sync-j="4" />
-  <project name="brandy-tools" path="brandy/brandy-2.0/tools" revision="sun300iw1-v821">
-    <linkfile src="build.sh" dest="brandy/brandy-2.0/build.sh" />
-  </project>
-  <project name="bsp" path="bsp" revision="sun300iw1-v821" />
-  <project name="build" path="build" revision="sun300iw1-v821">
-    <linkfile src="top_build.sh" dest="build.sh" />
-  </project>
-  <project name="device" path="device" revision="sun300iw1-v821" />
-  <project name="linux" path="kernel/linux-5.4-ansc" revision="sun300iw1-v821" />
-  <project name="rtos" path="rtos" revision="sun300iw1-v821">
-    <linkfile src="tools/scripts/source_envsetup.sh" dest="rtos/envsetup.sh" />
-  </project>
-  <project name="toolchains" path="prebuilt" revision="sun300iw1-v821" />
-  <project name="tools" path="tools" revision="sun300iw1-v821" />
-  <project name="u-boot" path="brandy/brandy-2.0/u-boot-2018" revision="sun300iw1-v821" />
+  <include name="v821/ipc-v821-v1.4-release.xml" />
 </manifest>
