@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="gitea" fetch="http://172.16.7.200:10082/Allwinner-Technology" />
-  <default revision="sun300iw1-v821" remote="gitea" sync-j="4" />
+  <remote name="github" fetch="http://172.16.7.200:10082/Allwinner-Technology" />
+  <default revision="sun300iw1-v821" remote="github" sync-j="4" />
   <project name="brandy-tools" path="brandy/brandy-2.0/tools" revision="sun300iw1-v821">
     <linkfile src="build.sh" dest="brandy/brandy-2.0/build.sh" />
   </project>
